@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: black;
+}
+
+div#shop {
+    max-width: 80%;
+    margin: 0 auto 0 auto;
+    background-color: white;
+}
+
+div#shop div#gallery {
+    display: inline-block;
+    width: 80%;
+}
+
+div#shop div#gallery ul {
+    list-style: none;
+}
+
+div#shop div#gallery ul li {
+    display: inline-block;
+    width: 30%;
+}
+
+div#shop div#gallery ul li a{
+  text-decoration: none;
+}
+
+div#shop div#gallery ul li a img{
+    width: 100%;
+}
+
+div#shop div#product {
+    display: inline-block;
+    width: 19%;
+    font-size: small;
+    vertical-align: top;
+}
+
+span.checked{
+    color: yellow;
+}

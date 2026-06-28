@@ -1,0 +1,46 @@
+body {
+    display: flex;
+    justify-content: center;
+}
+
+div#contener{
+    flex-basis: 80%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+div#contener header{
+    display:flex;
+    justify-content: center;
+    border: 2px solid black;
+    border-radius: 10px;
+    flex: 1;
+}
+
+div#contener div.wrapper {
+    display: flex;
+
+}
+
+div#contener div.wrapper nav#navigation {
+    flex-basis: 40%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+
+div#contener div.wrapper section.content {
+    flex-basis: auto;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+
+div#contener footer{
+    border: 2px solid black;
+    border-radius: 10px;
+    flex: 1;
+}

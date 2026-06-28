@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        body {
+            counter-reset: characters;
+        }
+
+        input:checked {
+            counter-increment: characters;
+        }
+
+        .total::after {
+            content: counter(characters);
+        }
+    </style>
+</head>
+<body>
+<h1>Selection CSS Counter</h1>
+<section class="characters">
+    <h2>Select characters:</h2>
+    <input id="q" type="checkbox"><label for="q">Quiniou</label>
+    <input id="r" type="checkbox"><label for="r">Remm</label>
+    <input id="b" type="checkbox"><label for="b">Berdjugin</label>
+
+</section>
+<section class="total">
+    Total selected:
+</section>
+
+</body>
+</html>

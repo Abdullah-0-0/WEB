@@ -1,0 +1,53 @@
+$font : Arial, Verdana;
+$font-size : 14px;
+$background-color1 : #1e7c9a;
+$background-color2 : #3b3b3b;
+
+/* TODO */
+ul {
+  font-family: $font;
+  font-size: $font-size;
+
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  li {
+    display: block;
+    position: relative;
+    float: left;
+    ul {
+      display: none;
+    }
+    a {
+      display: block;
+      text-decoration: none;
+      color: #ffffff;
+      border-top: 1px solid #ffffff;
+      padding: 5px 15px 5px 15px;
+      background: $background-color1;
+      margin-left: 1px;
+      white-space: nowrap;
+      &:hover{
+        background: $background-color2;
+      }
+    }
+  &:hover {
+    ul {
+      display: block;
+      position: absolute;
+    }
+    li {
+      float: none;
+      font-size: 11px;
+      a:hover{
+        background: $background-color1;
+      }
+    }
+    a {
+      background: $background-color2;
+    }
+  }
+  }
+}
+
+

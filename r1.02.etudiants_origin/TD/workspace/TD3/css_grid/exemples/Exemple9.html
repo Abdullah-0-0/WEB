@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<style>
+
+
+    .container {
+        display: grid;
+        grid-template-columns: 1fr 100px;
+        grid-template-rows: 1fr 2fr;
+
+        grid-auto-rows: 125px;
+        grid-auto-columns: 1fr;
+
+    }
+    .c1 {
+        background-color: aqua;
+        grid-column: 3;
+    }
+    .c2{
+        background-color: bisque;
+        grid-row: 3;
+    }
+
+
+</style>
+
+
+<div class="container">
+    <div class="c1"> 1 </div>
+    <div class="c2"> 2 </div>
+
+
+</div >
+
+</body>
+</html>

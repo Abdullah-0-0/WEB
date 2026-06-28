@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: black;
+}
+
+header#page_header {
+     max-width: 80%;
+     margin: 0 auto 0 auto;
+    background-color: white;
+    height: 100px;
+    line-height: 100px;
+    vertical-align: middle;
+    font-size: small;
+
+ }
+
+header#page_header span#title{
+    width: 20%;
+    display: inline-block;
+    text-align: center;
+    font-size: large;
+}
+
+header#page_header nav.menu_horizontal{
+    display: inline-block;
+    width: 79%;
+
+ }
+
+header#page_header nav.menu_horizontal ul {
+     list-style: none;
+    text-align: right;
+ }
+
+header#page_header nav.menu_horizontal ul li {
+    display: inline-block;
+    box-sizing: content-box;
+    margin: 0 2px;
+    border: 1px solid black;
+    padding: 2px 5px;
+    text-align: center;
+    line-height: 20px;
+
+}
+header#page_header nav.menu_horizontal ul li a {
+    text-decoration: none;
+    height: 100%;
+
+    display: inline-block;
+
+}
+

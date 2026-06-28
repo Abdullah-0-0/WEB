@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        body{
+            margin-top: 0;
+        }
+        .container {
+            width: 80%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .header, .footer{
+            text-align: center;
+        }
+
+
+        .right, .center {
+            vertical-align: top;
+        }
+
+        .header{
+            background-image: url(assets/imgs/header.png);
+
+            height: 271px;
+
+        }
+
+        .content::after{
+            content: '';
+            display: block;
+            clear: both;
+        }
+        .left {
+           float : left;
+            width: 30%;
+
+        }
+        .left::before{
+            content: "Accueil";
+            border-left: medium solid blue;
+            padding-right: 2rem;
+            margin-left: 2rem;
+        }
+        .center{
+            float : left;
+            width: 40%;
+        }
+        .right{
+            float: left;
+            width: 30%;
+        }
+
+        .right img {
+            width: 80%;
+            height: auto;
+        }
+        ul {
+            list-style: none;
+
+        }
+
+        li::after {
+            content: "+";
+            width: 2rem;
+        }
+        li:hover{
+            padding-left: 0.5rem;
+        }
+        .footer{
+            background-color: #002e5d;
+            height: 5rem;
+            line-height: 5rem;
+            vertical-align: center;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header"> Le header </div>
+    <div class="content">
+        <div class="left">
+            <ul>
+                <li> item1 </li>
+                <li> item2 </li>
+            </ul>
+        </div>
+        <div class="center">
+            <p> du blabla </p>
+        </div>
+        <div class="right">
+            <img src="assets/imgs/images.png" alt="remm">
+        </div>
+    </div>
+    <div class="footer"> Le footer</div>
+</div>
+</body>

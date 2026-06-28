@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: black;
+
+
+}
+
+header#page_header {
+
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    font-size: small;
+    height: 100px;
+}
+
+header#page_header div {
+    flex-basis: 80%;
+    display: flex;
+    align-items: center;
+
+}
+
+header#page_header div span#title{
+    font-size: large;
+    flex-basis: 20%;
+    display: flex;
+    justify-content: center;
+
+}
+
+header#page_header div nav.menu_horizontal{
+    flex-basis: 80%;
+    display: flex;
+    justify-content: flex-end;
+}
+
+header#page_header div nav.menu_horizontal ul {
+    list-style: none;
+    display: flex;
+
+}
+
+header#page_header div nav.menu_horizontal ul li {
+    border: 1px solid black;
+    margin: 0 5px;
+
+
+}
+header#page_header div nav.menu_horizontal ul li a {
+    text-decoration: none;
+    line-height: 20px;
+}
+
+
+div#archive {
+
+    background-color: lightgray;
+    flex-basis: 80%;
+
+
+}
+
+div#archive div.content {
+    display: flex;
+    justify-content: space-around;
+    height: 200px;
+    align-items: center;
+}
+
+div#archive div.content > span{
+
+
+
+    font-size: large;
+}
+
+div#archive div.content ul {
+    list-style: none;
+    display: flex;
+
+}
+
+div#archive div.content ul li {
+
+}
+
+div#archive div.content ul li a{
+    text-decoration: none;
+    pointer-events: none;
+}
+
+div#archive div.content ul li.active a{
+    pointer-events: all;
+}
+
+div#shop {
+    display: flex;
+    justify-content: center;
+    background-color: white;
+}
+
+div#shop > div {
+    flex-basis: 80%;
+    display: flex;
+}
+div#shop div div#gallery {
+    flex-basis: 80%;
+
+}
+
+div#shop div div#gallery ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    justify-content: space-between;
+}
+
+div#shop div div#gallery ul li {
+    flex-basis: 33%;
+}
+
+div#shop div div#gallery ul li a{
+    text-decoration: none;
+
+}
+
+div#shop div div#gallery ul li a img{
+    width: 100%;
+    height: auto;
+}
+
+div#shop div div#product {
+    flex-basis: 20%;
+    display: flex;
+    justify-content: space-around;
+}
+
+div#shop div div#product > div{
+   display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+span.checked{
+    color: yellow;
+}

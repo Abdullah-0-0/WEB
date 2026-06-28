@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<style>
+    .container {
+        display: grid;
+        grid-template: repeat(4, 1fr) / auto;
+    }
+    .c1 {
+        background-color: aqua;
+        grid-area: 2 / 2 / auto / span 3;
+    }
+    .c2{
+        background-color: bisque;
+    }
+
+    .c3{
+        background-color: cadetblue;
+    }
+</style>
+
+<div class="container">
+    <div class="c1"> 1 </div>
+    <div class="c2"> 2 </div>
+    <div class="c3"> 3 </div>
+</div >
+
+</body>
+</html>

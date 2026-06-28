@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+
+
+
+}
+
+header#page_header {
+
+
+}
+
+header#page_header div {
+
+
+}
+
+header#page_header div span#title{
+
+
+}
+
+header#page_header div nav.menu_horizontal{
+
+}
+
+header#page_header div nav.menu_horizontal ul {
+
+
+}
+
+header#page_header div nav.menu_horizontal ul li {
+
+
+
+}
+header#page_header div nav.menu_horizontal ul li a {
+
+}
+
+
+div#archive {
+
+
+
+
+}
+
+div#archive div.content {
+
+}
+
+div#archive div.content > span{
+
+
+
+
+}
+
+div#archive div.content ul {
+
+
+}
+
+div#archive div.content ul li {
+
+}
+
+div#archive div.content ul li a{
+
+}
+
+div#archive div.content ul li.active a{
+
+}
+
+div#shop {
+
+}
+
+div#shop > div {
+
+}
+div#shop div div#gallery {
+
+
+}
+
+div#shop div div#gallery ul {
+
+}
+
+div#shop div div#gallery ul li {
+
+}
+
+div#shop div div#gallery ul li a{
+
+
+}
+
+div#shop div div#gallery ul li a img{
+
+}
+
+div#shop div div#product {
+
+}
+
+div#shop div div#product > div{
+
+}
+
+span.checked{
+    color: yellow;
+}

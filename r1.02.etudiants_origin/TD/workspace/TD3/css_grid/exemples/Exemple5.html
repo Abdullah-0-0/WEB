@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<style>
+    .container{
+        display: grid;
+        grid-template-columns: repeat(4, 25%);
+        grid-template-rows: auto;
+        grid-template-areas: "header header header header"
+                            "sidebar . content content"
+                            "footer footer footer footer";
+    }
+    .c1 {
+        grid-area: header;
+        background-color: aqua;
+    }
+    .c2 {
+        grid-area:  sidebar;
+        background-color: bisque;
+    }
+    .c3 {
+       grid-area: content;
+        background-color: cadetblue;
+    }
+    .c4 {
+        grid-area: footer;
+        background-color: darkcyan;
+    }
+</style>
+
+<div class="container">
+    <div class="c1"> 1 </div>
+    <div class="c2"> 2 </div>
+    <div class="c3"> 3 </div>
+    <div class="c4"> 4 </div>
+</div >
+
+</body>
+</html>

@@ -1,0 +1,21 @@
+#left {
+    width: 25%;
+    float: left;
+    background-color: green;
+}
+
+#center {
+
+    background-color: blue;
+}
+
+#center::after{
+    content: '';
+    display: block;
+    clear: both;
+}
+#right {
+    float: right;
+    width: 25%;
+    background-color: red;
+}

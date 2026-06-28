@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<style>
+    body{
+        margin: 0;
+    }
+    .wrapper{
+        min-height: 100vh;
+        background: #ccc;
+        display: flex;
+        flex-direction: column;
+    }
+    .header, .footer{
+        height: 50px;
+        background: #666;
+        color: #fff;
+    }
+    .content {
+        display: flex;
+        flex: 1;
+        background: #999;
+        color: #000;
+    }
+    .columns{
+        display: flex;
+        flex:1;
+    }
+    .main{
+        flex: 1;
+        order: 2;
+        background: #eee;
+    }
+    .sidebar-first{
+        width: 20%;
+        background: #ccc;
+        order: 1;
+    }
+    .sidebar-second{
+        width: 20%;
+        order: 3;
+        background: #ddd;
+    }
+</style>
+<div class="wrapper">
+    <header class="header">HHHHH</header>
+    <section class="content">
+        <div class="columns">
+            <main class="main">CCC</main>
+            <aside class="sidebar-first">A1A1</aside>
+            <aside class="sidebar-second">A2A2</aside>
+        </div>
+    </section>
+    <footer class="footer">FFFFF</footer>
+</div>
+</body>
+</html>

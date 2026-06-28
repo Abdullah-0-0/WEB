@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>attribut</title>
+    <style>
+        a { color: blue; }
+        a[href^="#"] { background-color: gold; }
+        a[href*="example"] { background-color: silver;}
+        a[href*="insensitive" i] {color: cyan;}
+        a[href*="cAsE" s] {color: pink;}
+        a[href$=".org"] {color: red;}
+    </style>
+</head>
+<body>
+<ul>
+    <li><a href="#internal">Lien interne<a></li>
+    <li><a href="http://example.com">Lien d'exemple</a></li>
+    <li><a href="#InSensitive">Lien interne insensible à la casse</a></li>
+    <li><a href="http://example.org">Lien vers example.org</a></li>
+</ul>
+</body>
+</html>

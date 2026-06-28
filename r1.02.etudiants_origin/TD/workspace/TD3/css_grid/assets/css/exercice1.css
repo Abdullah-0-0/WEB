@@ -1,0 +1,36 @@
+html {
+    height: 100%;
+}
+body {
+    margin: 0 auto;
+    max-width: 80%;
+    height: 100%;
+}
+
+.grid {
+
+    height: 100%;
+
+}
+
+.grid > * {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.grid header {
+
+}
+
+.grid .sidebar-left{
+
+ }
+
+.grid .sidebar-right{
+
+}
+.grid footer {
+
+}

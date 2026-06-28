@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<form action="http://berdjugin.com/temp/php/info_request.php" method="post">
+
+    <fieldset>
+        <legend title="Ce champ est obligatoire">Qualité </legend>
+        <input type="radio" required name="title" id="r1" value="Mr" checked><label for="r1">M.</label>
+        <input type="radio" required name="title" id="r2" value="Ms"><label for="r2">Mme.</label>
+    </fieldset>
+
+    <p>
+        <label for="n1">Quel est votre âge ?</label>
+        <input type="number" min="12" max="120" step="1" id="n1" name="age" value="18">
+    </p>
+    <p>
+        <label for="t1" title="Ce champ est obligatoire"> Quel est votre fruit favori ?</label>
+        <input type="text" id="t1" name="fruitDDD" list="l1" required
+               pattern="[Bb]anane|[Cc]erise|[Cc]itron|[Ff]raise|[Oo]range|[Pp]omme" value="Pomme">
+        <datalist id="l1">
+            <option>Banane</option>
+            <option>Cerise</option>
+            <option>Citron</option>
+            <option>Fraise</option>
+            <option>Orange</option>
+            <option>Pomme</option>
+        </datalist>
+    </p>
+    <p>
+        <label for="t2">Quelle est votre adresse électronique ?</label>
+        <input type="email" id="t2" name="email" value="jean@jean.fr">
+    </p>
+    <p>
+        <label for="t3">Laissez un court message</label>
+        <textarea id="t3" name="msg" maxlength="140" rows="5"></textarea>
+    </p>
+    <p>
+        <input type="checkbox" name="chec[]"> <input type="checkbox" name="chec[]">
+    </p>
+    <p>
+        <button>Soumettre</button>
+    </p>
+</form>
+</body>
+</html>

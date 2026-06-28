@@ -1,0 +1,33 @@
+* {
+    box-sizing: border-box;
+}
+
+header, footer, article, nav, aside {
+    padding: 1em;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+}
+.col-1 {
+    background: #D7E8D4;
+}
+.col-2 {
+
+}
+.content {
+
+}
+.content > article {
+    min-height: 60vh;
+}
+.content > aside {
+    background: beige;
+
+}
+header, footer {
+    background: yellowgreen;
+    height: 20vh;
+}
+

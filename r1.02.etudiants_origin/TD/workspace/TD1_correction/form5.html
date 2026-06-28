@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Form 5</title>
+</head>
+<body>
+<fieldset>
+    <legend> Un formulaire </legend>
+    <form action="http://51.255.50.155/info_request.php" method="post">
+        <label for="idPrenom"> Prénom : </label> <br>
+        <input type="text" name="prenom" id="idPrenom" placeholder="votre prénom">
+        <br>
+        <label for="idNom"> Nom : </label><br>
+        <input type="text" name="nom" id="idNom" placeholder="votre nom">
+        <br>
+        <label for="idPassword"> Mot de passe : </label><br>
+        <input type="password" name="password" id="idPassword" placeholder="mdp"> <br>
+        <label for="idPasswordConfirm"> Confirmation du mot de passe : </label><br>
+        <input type="password" name="passwordConfirm" id="idPasswordConfirm" placeholder="mdp">
+        <br>
+        Genre :
+        <label for="idHomme">Homme</label>
+        <input type="radio" name="genre" value="h" id="idHomme" checked>
+        <label for="idFemme">Femme</label>
+        <input type="radio" name="genre" value="f" id="idFemme">
+        <br>
+        Animal de compagnie :
+        <label for="idFuret"> Furet </label>
+        <input type="checkbox" name="furet" id="idFuret">
+        <label for="idLapin"> Lapin</label>
+        <input type="checkbox" name="lapin" id="idLapin">
+        <br>
+        Date de naissance :
+        <input type="date" name="day" min="2000-01-02" max="2010-31-12" >
+        <br>
+        E-mail:
+        <input type="email" name="email" placeholder="email">
+        <br>
+        Page perso :
+        <input type="url" name="homepage" placeholder="home page">
+        <br>
+        Téléphone:
+        <input type="tel" name="usrtel" placeholder="no de téléphone">
+        <br> <br>
+        Groupe :
+        <select name="groupe">
+            <option value="groupe1"> groupe un</option>
+            <option value="groupe2"> groupe deux</option>
+            <option value="groupe3"> groupe trois </option>
+            <option value="groupe4" selected> groupe quatre</option>
+        </select>
+        <br>
+        Centre d'intérêt
+        <select name="centreInteret[]" multiple size="3">
+            <option> informatique </option>
+            <option> data processing </option>
+            <option>Datenverarbeitung </option>
+            <option> informatica</option>
+        </select>
+        <br><br>
+        CV :
+        <textarea name="message" rows="10" cols="50">
+        Etudiant l'IUT de ...
+        </textarea>
+        <br>
+        Sport :
+        <input list="sport" name="sport">
+        <datalist id="sport">
+            <option value="Boxe">
+            <option value="Judo">
+            <option value="Jujitsu">
+            <option value="Ski">
+            <option value="Plongée">
+        </datalist>
+        <br>
+        <input type="button" onclick="alert('Un peu de JS'); return false;" value="Clique moi!">
+        <input type="reset" value="Reset">
+        <input type="submit" value="Submit">
+        <input type="hidden" name="cache" value="inconnue">
+    </form>
+</fieldset>
+</body>
+</html>

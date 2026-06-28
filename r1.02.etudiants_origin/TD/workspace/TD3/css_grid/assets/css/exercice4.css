@@ -1,0 +1,44 @@
+html {
+    height: 100%;
+}
+body {
+
+    height: 100%;
+}
+
+div.container {
+    height: 100%;
+    margin: 0 auto;
+    max-width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+div.container form.register {
+    display: grid;
+    grid-template-columns: [gauche] 1fr [droite] 1fr;
+    grid-template-rows: auto;
+    background-color: #33b5e5;
+    grid-gap: 10px;
+    padding: 20px;
+
+
+}
+
+div.container form.register input[name="nom"] {
+
+}
+
+
+div.container form.register input[name="prenom"] {
+
+}
+
+div.container form.register input[name="email"] {
+
+}
+
+div.container form.register input[type="submit"] {
+
+}

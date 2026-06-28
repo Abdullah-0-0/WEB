@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<style>
+    .container{
+        display: grid;
+        grid-template-columns: [main-start] 1fr [content-start] 1fr [content-end] 1fr [main-end];
+        grid-template-rows: [main-start] 100px [content-start] 100px [content-end] 100px [main-end];
+    }
+    .c1 {
+        grid-column-start: main-start;
+        grid-row-start: main-start;
+        grid-row-end: main-end;
+        background-color: aqua;
+    }
+    .c2 {
+        grid-column-start: content-end;
+        grid-row-start: main-start;
+        grid-row-end: content-end;
+        background-color: bisque;
+    }
+    .c3 {
+        grid-column-start: content-start;
+        grid-row-start: main-start;
+        background-color: cadetblue;
+    }
+    .c4 {
+        grid-column-start: content-start;
+        grid-column-end: main-end;
+        grid-row-start: content-end;
+        background-color: darkcyan;
+    }
+</style>
+
+<div class="container">
+    <div class="c1"> 1 </div>
+    <div class="c2"> 2 </div>
+    <div class="c3"> 3 </div>
+    <div class="c4"> 4 </div>
+</div >
+
+</body>
+</html>

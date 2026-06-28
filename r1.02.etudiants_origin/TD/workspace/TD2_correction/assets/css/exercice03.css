@@ -1,0 +1,42 @@
+.menu ul {
+    list-style: none;
+    padding: 0;
+}
+
+.menu ul li {
+    width:80px;
+    text-align: center;
+}
+
+.menu > ul > li{
+    position: relative;
+    background-color: blue;
+}
+
+.menu > ul > li > ul {
+    display: none;
+    position: absolute;
+}
+
+.menu > ul  > li:hover > ul {
+    display: block;
+
+}
+
+.menu.horizontal > ul > li  {
+    display: inline-block;
+
+}
+
+.menu > ul > li > ul > li {
+    background-color: green;
+}
+
+.menu.horizontal > ul  > li:hover > ul {
+    left: 0;
+}
+
+.menu.vertical > ul  > li:hover > ul {
+    left: 80px;
+    top: 0;
+}

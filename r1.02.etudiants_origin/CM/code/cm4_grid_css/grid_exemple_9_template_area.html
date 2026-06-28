@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <style>
+        body {
+            margin: 40px;
+        }
+
+        .box {
+            background-color: #444;
+            color: #fff;
+            border-radius: 5px;
+            padding: 20px;
+            font-size: 150%;
+        }
+        .wrapper {
+            background-color: #fff;
+            color: #444;
+        }
+        .wrapper {
+            display: grid;
+            grid-gap: 10px;
+            grid-template-columns: 120px 120px 120px;
+            grid-template-areas: "toto header  header"
+                                 "sidebar content content";
+        }
+        .sidebar {
+            grid-area: toto;
+        }
+
+        .content {
+            grid-area: content;
+        }
+
+        .header {
+            grid-area: header;
+        }
+
+    </style>
+</head>
+<body>
+<div class="wrapper">
+    <div class="box header">Header</div>
+    <div class="box sidebar">Sidebar</div>
+    <div class="box content">Content</div>
+</div>
+</body>
+</html>

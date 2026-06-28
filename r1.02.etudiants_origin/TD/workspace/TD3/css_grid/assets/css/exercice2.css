@@ -1,0 +1,41 @@
+html {
+    height: 100%;
+}
+body {
+    margin: 0 auto;
+    max-width: 80%;
+    height: 100%;
+}
+
+.grid {
+    height: 100%;
+    display: grid;
+    grid-template-columns: 1fr  3fr 1fr;
+    grid-template-rows: 10% auto 10%;
+    grid-template-areas: "header header header"
+                        "sidebar-left . sidebar-right"
+                        "footer footer footer"
+}
+
+.grid > * {
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.grid header {
+
+}
+
+.grid .sidebar-left{
+
+ }
+
+.grid .sidebar-right{
+
+}
+.grid footer {
+
+}

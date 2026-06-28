@@ -1,0 +1,23 @@
+.exemple figure {
+    width: 40%;
+    float: left;
+}
+.exemple figure img {
+    width: 100%;
+}
+
+.exemple figcaption {
+    background-color: #222;
+    color: #fff;
+    font: italic smaller sans-serif;
+    padding: 3px;
+    text-align: center;
+}
+
+.exemple p::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+
